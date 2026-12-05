@@ -2,6 +2,8 @@
 
 A language model has just read a project register. The next question could ask for a name, a budget, or the coordinator of a project whose name differs from another by one letter. The model can compute the document cache once, before it sees the question. **Can it keep just 4 bits per key coordinate and still answer a type of question that was absent when it learned how to quantize?**
 
+Read the [four-page paper](papers/conference.pdf) for the main result or the [extended paper](papers/extended.pdf) for the derivation, statistical analysis, and implementation details.
+
 ## One document, three ways to read it
 
 These three questions come from the same frozen test document, `v1_test_projects_long_late_00`. The table shortens the prompt wording. The reference answers are exact. [Test documents and questions](artifacts/inference/data/formal_v1/documents/test.jsonl)

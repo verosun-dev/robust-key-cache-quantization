@@ -4,6 +4,13 @@ Zeyu Heng, Veronica Sun, and Kevin Ma · University of Michigan · MATH 559
 
 Can a rotation learned on two kinds of retrieval questions preserve answer accuracy when a language model encounters a third? We study this question in Qwen2.5-3B-Instruct using a synthetic retrieval benchmark. An orthogonal change of coordinates preserves query–key dot products in exact arithmetic, but the choice of coordinates changes the errors introduced by 4-bit quantization. We fit one rotation per attention layer and key/value head, quantize keys in groups of 32, and keep values in BF16. [Read the study guide](START_HERE.md)
 
+## Papers
+
+- [Conference version (PDF, 4 pages)](papers/conference.pdf) — *Robust Key-Cache Quantization for Unseen Query Types*. A concise account of the method and held-out retrieval results.
+- [Extended version (PDF, 8 pages)](papers/extended.pdf) — *Robust Key-Cache Quantization for Unseen Query Types: Geometry, Statistical Evaluation, and Systems Analysis*. Includes the geometric derivation, paired comparisons, error analysis, and implementation details.
+
+The extended paper uses the original experiment paths on page 7. In this repository, use [`artifacts/repro/reproduce.py`](artifacts/repro/reproduce.py) to recompute the tables and [`artifacts/inference/replay.py`](artifacts/inference/replay.py) to replay inference.
+
 ## Held-out retrieval accuracy
 
 Each row holds one question type out of calibration. The entries count exact matches out of 216 held-out questions from 108 test documents. All three folds use the same test documents.
@@ -47,7 +54,3 @@ python artifacts/repro/reproduce.py --output reproduced_results.json
 | [docs](docs/) | Experimental protocols, baselines, rotation learning, and geometric loss |
 | [results](results/) | Stage reports, final test counts, paired comparisons, and case analyses |
 | [figures](figures/) | Transfer and diagnostic figures from the experiment |
-
-## Publication status
-
-This repository accompanies the MATH 559 research project. A link and citation for the formal paper will be added when available.
