@@ -1,0 +1,43 @@
+{
+  "dataset_id": "math559_controlled_retrieval_v1",
+  "release_date": "2026-12-01",
+  "seed": 55920261201,
+  "language": "en",
+  "source": "deterministically_generated_synthetic_registers",
+  "domains": [
+    "projects",
+    "shipments",
+    "stations"
+  ],
+  "lengths": {
+    "short": 384,
+    "medium": 896,
+    "long": 1536
+  },
+  "context_token_overshoot_limit": 110,
+  "positions": [
+    "early",
+    "middle",
+    "late"
+  ],
+  "documents_per_stratum": {
+    "development": 1,
+    "calibration": 4,
+    "validation": 2,
+    "test": 4
+  },
+  "questions_per_type_per_document": 2,
+  "question_types": [
+    "factual",
+    "numerical",
+    "distractor"
+  ],
+  "max_input_tokens": 2048,
+  "system_prompt": "Answer the question using only the supplied register. Return only the requested value, without explanation. If the value is absent, return UNKNOWN.",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "local_model_dir": "models/Qwen2.5-3B-Instruct",
+  "scoring": "nfkc_casefold_whitespace_boundary_sentence_punctuation_exact_match_v1",
+  "split_unit": "document",
+  "test_policy": "All hyperparameter and method choices must be frozen before examining any fold's test performance. Held-out question types are excluded from BOTH fitting and validation in that fold."
+}

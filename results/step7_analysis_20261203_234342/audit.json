@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "new_training": false,
+  "new_model_inference": false,
+  "changed_matrices": false,
+  "changed_scoring_or_coverage_thresholds": false,
+  "old_files_unchanged": 1151,
+  "folds": 3,
+  "distinct_documents": 108,
+  "distinct_questions": 648,
+  "logical_prediction_scores_rechecked": 11664,
+  "question_mode_local_metrics_readback": 9720,
+  "selected_fold_question_cases": 20,
+  "all_frozen_summary_counts_reconciled": true,
+  "all_four_geometry_pair_comparison_counts_reconciled": true,
+  "fold_roles_verified": true,
+  "case_selection_posthoc_and_deterministic": true,
+  "folds_not_pooled": true,
+  "new_significance_tests": false,
+  "script_sha256": "03e31798dc5ccdf91d4b38d23226956b00da046345327ae9668177fd68f5f045"
+}

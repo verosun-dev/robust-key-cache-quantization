@@ -1,0 +1,1028 @@
+{
+  "factual": {
+    "test_unseen": {
+      "hadamard -> average": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 67,
+        "damaged": 10,
+        "accuracy_difference": 0.2638888888888889,
+        "ci95": [
+          0.19432870370370373,
+          0.3425925925925926
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 66,
+        "damaged": 18,
+        "accuracy_difference": 0.2222222222222222,
+        "ci95": [
+          0.1527777777777778,
+          0.2962962962962963
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 70,
+        "damaged": 4,
+        "accuracy_difference": 0.3055555555555556,
+        "ci95": [
+          0.24074074074074073,
+          0.375
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 16,
+        "damaged": 7,
+        "accuracy_difference": 0.041666666666666664,
+        "ci95": [
+          0.0,
+          0.08796296296296297
+        ],
+        "valid_replicates": 2000
+      },
+      "worst -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 24,
+        "damaged": 6,
+        "accuracy_difference": 0.08333333333333333,
+        "ci95": [
+          0.037037037037037035,
+          0.12962962962962962
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> average": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 58,
+        "damaged": 10,
+        "accuracy_difference": 0.2222222222222222,
+        "ci95": [
+          0.1574074074074074,
+          0.2916666666666667
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 56,
+        "damaged": 17,
+        "accuracy_difference": 0.18055555555555555,
+        "ci95": [
+          0.11574074074074074,
+          0.25462962962962965
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 63,
+        "damaged": 6,
+        "accuracy_difference": 0.2638888888888889,
+        "ci95": [
+          0.2037037037037037,
+          0.3287037037037037
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> identity": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 1,
+        "damaged": 66,
+        "accuracy_difference": -0.30092592592592593,
+        "ci95": [
+          -0.3611111111111111,
+          -0.24074074074074073
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> hadamard": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 2,
+        "damaged": 76,
+        "accuracy_difference": -0.3425925925925926,
+        "ci95": [
+          -0.41203703703703703,
+          -0.2777777777777778
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> average": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 2,
+        "damaged": 19,
+        "accuracy_difference": -0.0787037037037037,
+        "ci95": [
+          -0.125,
+          -0.037037037037037035
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 0,
+        "damaged": 26,
+        "accuracy_difference": -0.12037037037037036,
+        "ci95": [
+          -0.16203703703703703,
+          -0.0787037037037037
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 1,
+        "damaged": 9,
+        "accuracy_difference": -0.037037037037037035,
+        "ci95": [
+          -0.06481481481481481,
+          -0.009259259259259259
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 17,
+        "damaged": 26,
+        "accuracy_difference": -0.041666666666666664,
+        "ci95": [
+          -0.10648148148148148,
+          0.023148148148148147
+        ],
+        "valid_replicates": 2000
+      }
+    },
+    "test_seen": {
+      "hadamard -> average": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 99,
+        "damaged": 26,
+        "accuracy_difference": 0.16898148148148148,
+        "ci95": [
+          0.12268518518518519,
+          0.2152777777777778
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 108,
+        "damaged": 25,
+        "accuracy_difference": 0.19212962962962962,
+        "ci95": [
+          0.1412037037037037,
+          0.24305555555555555
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 106,
+        "damaged": 23,
+        "accuracy_difference": 0.19212962962962962,
+        "ci95": [
+          0.14346064814814816,
+          0.24305555555555555
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 38,
+        "damaged": 28,
+        "accuracy_difference": 0.023148148148148147,
+        "ci95": [
+          -0.016203703703703703,
+          0.0625
+        ],
+        "valid_replicates": 2000
+      },
+      "worst -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 29,
+        "damaged": 29,
+        "accuracy_difference": 0.0,
+        "ci95": [
+          -0.03935185185185185,
+          0.034722222222222224
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> average": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 72,
+        "damaged": 26,
+        "accuracy_difference": 0.10648148148148148,
+        "ci95": [
+          0.06481481481481481,
+          0.14814814814814814
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 75,
+        "damaged": 19,
+        "accuracy_difference": 0.12962962962962962,
+        "ci95": [
+          0.09027777777777778,
+          0.1712962962962963
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 73,
+        "damaged": 17,
+        "accuracy_difference": 0.12962962962962962,
+        "ci95": [
+          0.09027777777777778,
+          0.16898148148148148
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> identity": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 5,
+        "damaged": 85,
+        "accuracy_difference": -0.18518518518518517,
+        "ci95": [
+          -0.2222222222222222,
+          -0.14583333333333334
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> hadamard": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 10,
+        "damaged": 117,
+        "accuracy_difference": -0.24768518518518517,
+        "ci95": [
+          -0.29398148148148145,
+          -0.2013888888888889
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> average": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 5,
+        "damaged": 39,
+        "accuracy_difference": -0.0787037037037037,
+        "ci95": [
+          -0.1111111111111111,
+          -0.046296296296296294
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 8,
+        "damaged": 32,
+        "accuracy_difference": -0.05555555555555555,
+        "ci95": [
+          -0.08564814814814815,
+          -0.02546296296296296
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 6,
+        "damaged": 30,
+        "accuracy_difference": -0.05555555555555555,
+        "ci95": [
+          -0.08333333333333333,
+          -0.027777777777777776
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 34,
+        "damaged": 24,
+        "accuracy_difference": 0.023148148148148147,
+        "ci95": [
+          -0.013888888888888888,
+          0.057928240740740426
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "numerical": {
+    "test_unseen": {
+      "hadamard -> average": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 36,
+        "damaged": 5,
+        "accuracy_difference": 0.14351851851851852,
+        "ci95": [
+          0.08784722222222223,
+          0.2037037037037037
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 37,
+        "damaged": 10,
+        "accuracy_difference": 0.125,
+        "ci95": [
+          0.06018518518518518,
+          0.18981481481481483
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 36,
+        "damaged": 4,
+        "accuracy_difference": 0.14814814814814814,
+        "ci95": [
+          0.09259259259259259,
+          0.20833333333333334
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 5,
+        "damaged": 4,
+        "accuracy_difference": 0.004629629629629629,
+        "ci95": [
+          -0.023148148148148147,
+          0.032407407407407406
+        ],
+        "valid_replicates": 2000
+      },
+      "worst -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 9,
+        "damaged": 4,
+        "accuracy_difference": 0.023148148148148147,
+        "ci95": [
+          -0.013888888888888888,
+          0.06018518518518518
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> average": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 19,
+        "damaged": 5,
+        "accuracy_difference": 0.06481481481481481,
+        "ci95": [
+          0.018518518518518517,
+          0.1111111111111111
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 17,
+        "damaged": 7,
+        "accuracy_difference": 0.046296296296296294,
+        "ci95": [
+          0.004629629629629629,
+          0.08796296296296297
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 19,
+        "damaged": 4,
+        "accuracy_difference": 0.06944444444444445,
+        "ci95": [
+          0.023148148148148147,
+          0.11574074074074074
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> identity": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 0,
+        "damaged": 20,
+        "accuracy_difference": -0.09259259259259259,
+        "ci95": [
+          -0.13425925925925927,
+          -0.05555555555555555
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> hadamard": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 0,
+        "damaged": 37,
+        "accuracy_difference": -0.1712962962962963,
+        "ci95": [
+          -0.22685185185185186,
+          -0.12037037037037036
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> average": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 0,
+        "damaged": 6,
+        "accuracy_difference": -0.027777777777777776,
+        "ci95": [
+          -0.05092592592592592,
+          -0.009259259259259259
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 0,
+        "damaged": 10,
+        "accuracy_difference": -0.046296296296296294,
+        "ci95": [
+          -0.0787037037037037,
+          -0.018518518518518517
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 0,
+        "damaged": 5,
+        "accuracy_difference": -0.023148148148148147,
+        "ci95": [
+          -0.041666666666666664,
+          -0.004629629629629629
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 4,
+        "damaged": 8,
+        "accuracy_difference": -0.018518518518518517,
+        "ci95": [
+          -0.05555555555555555,
+          0.018518518518518517
+        ],
+        "valid_replicates": 2000
+      }
+    },
+    "test_seen": {
+      "hadamard -> average": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 139,
+        "damaged": 34,
+        "accuracy_difference": 0.24305555555555555,
+        "ci95": [
+          0.18055555555555555,
+          0.3101851851851852
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 137,
+        "damaged": 33,
+        "accuracy_difference": 0.24074074074074073,
+        "ci95": [
+          0.18055555555555555,
+          0.3055555555555556
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 136,
+        "damaged": 28,
+        "accuracy_difference": 0.25,
+        "ci95": [
+          0.19207175925925926,
+          0.3101851851851852
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 38,
+        "damaged": 35,
+        "accuracy_difference": 0.006944444444444444,
+        "ci95": [
+          -0.03009259259259259,
+          0.04398148148148148
+        ],
+        "valid_replicates": 2000
+      },
+      "worst -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 44,
+        "damaged": 40,
+        "accuracy_difference": 0.009259259259259259,
+        "ci95": [
+          -0.032407407407407406,
+          0.05092592592592592
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> average": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 114,
+        "damaged": 28,
+        "accuracy_difference": 0.19907407407407407,
+        "ci95": [
+          0.14814814814814814,
+          0.2523148148148148
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 114,
+        "damaged": 29,
+        "accuracy_difference": 0.19675925925925927,
+        "ci95": [
+          0.14583333333333334,
+          0.24768518518518517
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 114,
+        "damaged": 25,
+        "accuracy_difference": 0.20601851851851852,
+        "ci95": [
+          0.1550925925925926,
+          0.26157407407407407
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> identity": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 6,
+        "damaged": 131,
+        "accuracy_difference": -0.28935185185185186,
+        "ci95": [
+          -0.33796296296296297,
+          -0.24537037037037038
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> hadamard": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 12,
+        "damaged": 156,
+        "accuracy_difference": -0.3333333333333333,
+        "ci95": [
+          -0.39351851851851855,
+          -0.2777777777777778
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> average": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 8,
+        "damaged": 47,
+        "accuracy_difference": -0.09027777777777778,
+        "ci95": [
+          -0.125,
+          -0.05555555555555555
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 8,
+        "damaged": 48,
+        "accuracy_difference": -0.09259259259259259,
+        "ci95": [
+          -0.12731481481481483,
+          -0.06018518518518518
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 9,
+        "damaged": 45,
+        "accuracy_difference": -0.08333333333333333,
+        "ci95": [
+          -0.11574074074074074,
+          -0.05092592592592592
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 35,
+        "damaged": 36,
+        "accuracy_difference": -0.0023148148148148147,
+        "ci95": [
+          -0.04398148148148148,
+          0.037037037037037035
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "distractor": {
+    "test_unseen": {
+      "hadamard -> average": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 64,
+        "damaged": 16,
+        "accuracy_difference": 0.2222222222222222,
+        "ci95": [
+          0.14351851851851852,
+          0.30092592592592593
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 70,
+        "damaged": 17,
+        "accuracy_difference": 0.24537037037037038,
+        "ci95": [
+          0.1574074074074074,
+          0.3333333333333333
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 71,
+        "damaged": 23,
+        "accuracy_difference": 0.2222222222222222,
+        "ci95": [
+          0.12962962962962962,
+          0.3148148148148148
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 24,
+        "damaged": 24,
+        "accuracy_difference": 0.0,
+        "ci95": [
+          -0.06481481481481481,
+          0.06481481481481481
+        ],
+        "valid_replicates": 2000
+      },
+      "worst -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 21,
+        "damaged": 26,
+        "accuracy_difference": -0.023148148148148147,
+        "ci95": [
+          -0.08796296296296297,
+          0.037037037037037035
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> average": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 53,
+        "damaged": 15,
+        "accuracy_difference": 0.17592592592592593,
+        "ci95": [
+          0.10185185185185185,
+          0.25
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 54,
+        "damaged": 11,
+        "accuracy_difference": 0.19907407407407407,
+        "ci95": [
+          0.13425925925925927,
+          0.2638888888888889
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 53,
+        "damaged": 15,
+        "accuracy_difference": 0.17592592592592593,
+        "ci95": [
+          0.11574074074074074,
+          0.24074074074074073
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> identity": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 5,
+        "damaged": 65,
+        "accuracy_difference": -0.2777777777777778,
+        "ci95": [
+          -0.3425925925925926,
+          -0.21296296296296297
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> hadamard": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 10,
+        "damaged": 80,
+        "accuracy_difference": -0.32407407407407407,
+        "ci95": [
+          -0.4028935185185185,
+          -0.24537037037037038
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> average": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 4,
+        "damaged": 26,
+        "accuracy_difference": -0.10185185185185185,
+        "ci95": [
+          -0.1527777777777778,
+          -0.05555555555555555
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 9,
+        "damaged": 26,
+        "accuracy_difference": -0.0787037037037037,
+        "ci95": [
+          -0.13425925925925927,
+          -0.023148148148148147
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> geometry": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 6,
+        "damaged": 28,
+        "accuracy_difference": -0.10185185185185185,
+        "ci95": [
+          -0.1574074074074074,
+          -0.046296296296296294
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> worst": {
+        "n": 216,
+        "documents": 108,
+        "repaired": 23,
+        "damaged": 18,
+        "accuracy_difference": 0.023148148148148147,
+        "ci95": [
+          -0.032407407407407406,
+          0.07407407407407407
+        ],
+        "valid_replicates": 2000
+      }
+    },
+    "test_seen": {
+      "hadamard -> average": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 98,
+        "damaged": 21,
+        "accuracy_difference": 0.17824074074074073,
+        "ci95": [
+          0.13425925925925927,
+          0.2222222222222222
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 105,
+        "damaged": 20,
+        "accuracy_difference": 0.19675925925925927,
+        "ci95": [
+          0.15046296296296297,
+          0.24537037037037038
+        ],
+        "valid_replicates": 2000
+      },
+      "hadamard -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 105,
+        "damaged": 12,
+        "accuracy_difference": 0.2152777777777778,
+        "ci95": [
+          0.1712962962962963,
+          0.26157407407407407
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 32,
+        "damaged": 16,
+        "accuracy_difference": 0.037037037037037035,
+        "ci95": [
+          0.004629629629629629,
+          0.06944444444444445
+        ],
+        "valid_replicates": 2000
+      },
+      "worst -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 26,
+        "damaged": 18,
+        "accuracy_difference": 0.018518518518518517,
+        "ci95": [
+          -0.013888888888888888,
+          0.05092592592592592
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> average": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 71,
+        "damaged": 20,
+        "accuracy_difference": 0.11805555555555555,
+        "ci95": [
+          0.07407407407407407,
+          0.16435185185185186
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 81,
+        "damaged": 22,
+        "accuracy_difference": 0.13657407407407407,
+        "ci95": [
+          0.09027777777777778,
+          0.18981481481481483
+        ],
+        "valid_replicates": 2000
+      },
+      "identity -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 81,
+        "damaged": 14,
+        "accuracy_difference": 0.1550925925925926,
+        "ci95": [
+          0.1111111111111111,
+          0.2013888888888889
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> identity": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 1,
+        "damaged": 86,
+        "accuracy_difference": -0.19675925925925927,
+        "ci95": [
+          -0.24074074074074073,
+          -0.1574074074074074
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> hadamard": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 2,
+        "damaged": 113,
+        "accuracy_difference": -0.2569444444444444,
+        "ci95": [
+          -0.30092592592592593,
+          -0.21521990740740773
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> average": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 1,
+        "damaged": 35,
+        "accuracy_difference": -0.0787037037037037,
+        "ci95": [
+          -0.1087962962962963,
+          -0.05324074074074074
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 2,
+        "damaged": 28,
+        "accuracy_difference": -0.06018518518518518,
+        "ci95": [
+          -0.08564814814814815,
+          -0.037037037037037035
+        ],
+        "valid_replicates": 2000
+      },
+      "bf16 -> geometry": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 2,
+        "damaged": 20,
+        "accuracy_difference": -0.041666666666666664,
+        "ci95": [
+          -0.06712962962962964,
+          -0.018518518518518517
+        ],
+        "valid_replicates": 2000
+      },
+      "average -> worst": {
+        "n": 432,
+        "documents": 108,
+        "repaired": 33,
+        "damaged": 25,
+        "accuracy_difference": 0.018518518518518517,
+        "ci95": [
+          -0.018518518518518517,
+          0.05555555555555555
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  }
+}

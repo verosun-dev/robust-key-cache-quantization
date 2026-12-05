@@ -1,0 +1,3 @@
+artifacts/inference/** -text
+artifacts/repro/** -text
+calibration_source/** -text

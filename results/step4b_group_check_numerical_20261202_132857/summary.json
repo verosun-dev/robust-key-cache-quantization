@@ -1,0 +1,247 @@
+{
+  "status": "complete",
+  "kind": "group_check",
+  "heldout": null,
+  "modes": {
+    "bf16": {
+      "n": 27,
+      "correct": 27,
+      "accuracy": 1.0,
+      "by_type": {
+        "distractor": {
+          "correct": 9,
+          "n": 9
+        },
+        "factual": {
+          "correct": 9,
+          "n": 9
+        },
+        "numerical": {
+          "correct": 9,
+          "n": 9
+        }
+      },
+      "truncated": 0
+    },
+    "hadamard_bf16": {
+      "n": 27,
+      "correct": 27,
+      "accuracy": 1.0,
+      "by_type": {
+        "distractor": {
+          "correct": 9,
+          "n": 9
+        },
+        "factual": {
+          "correct": 9,
+          "n": 9
+        },
+        "numerical": {
+          "correct": 9,
+          "n": 9
+        }
+      },
+      "truncated": 0,
+      "mean_score_relative_l2": 0.0011611762576457638,
+      "mean_output_relative_l2": 0.0031473698297716244,
+      "mean_mean_attention_tv": 0.001858979717367463,
+      "mean_key_relative_l2": 0.0016566982795372706
+    },
+    "identity_g32": {
+      "n": 27,
+      "correct": 23,
+      "accuracy": 0.8518518518518519,
+      "by_type": {
+        "distractor": {
+          "correct": 6,
+          "n": 9
+        },
+        "factual": {
+          "correct": 8,
+          "n": 9
+        },
+        "numerical": {
+          "correct": 9,
+          "n": 9
+        }
+      },
+      "truncated": 0,
+      "mean_score_relative_l2": 0.04938130016203015,
+      "mean_output_relative_l2": 0.14895706463414649,
+      "mean_mean_attention_tv": 0.09046068531748505,
+      "mean_key_relative_l2": 0.09568700457702928
+    },
+    "hadamard_g32": {
+      "n": 27,
+      "correct": 23,
+      "accuracy": 0.8518518518518519,
+      "by_type": {
+        "distractor": {
+          "correct": 7,
+          "n": 9
+        },
+        "factual": {
+          "correct": 9,
+          "n": 9
+        },
+        "numerical": {
+          "correct": 7,
+          "n": 9
+        }
+      },
+      "truncated": 0,
+      "mean_score_relative_l2": 0.03779448052692953,
+      "mean_output_relative_l2": 0.11805291513958342,
+      "mean_mean_attention_tv": 0.07053733510137708,
+      "mean_key_relative_l2": 0.07654700813093293
+    },
+    "identity_g64": {
+      "n": 27,
+      "correct": 12,
+      "accuracy": 0.4444444444444444,
+      "by_type": {
+        "distractor": {
+          "correct": 4,
+          "n": 9
+        },
+        "factual": {
+          "correct": 3,
+          "n": 9
+        },
+        "numerical": {
+          "correct": 5,
+          "n": 9
+        }
+      },
+      "truncated": 0,
+      "mean_score_relative_l2": 0.0580477844371913,
+      "mean_output_relative_l2": 0.18674981652583417,
+      "mean_mean_attention_tv": 0.10937141706024914,
+      "mean_key_relative_l2": 0.12794658552086466
+    },
+    "hadamard_g64": {
+      "n": 27,
+      "correct": 14,
+      "accuracy": 0.5185185185185185,
+      "by_type": {
+        "distractor": {
+          "correct": 4,
+          "n": 9
+        },
+        "factual": {
+          "correct": 4,
+          "n": 9
+        },
+        "numerical": {
+          "correct": 6,
+          "n": 9
+        }
+      },
+      "truncated": 0,
+      "mean_score_relative_l2": 0.042802659483720966,
+      "mean_output_relative_l2": 0.1295961237505214,
+      "mean_mean_attention_tv": 0.07782408288093629,
+      "mean_key_relative_l2": 0.08635595415305565
+    },
+    "identity_g128": {
+      "n": 27,
+      "correct": 1,
+      "accuracy": 0.037037037037037035,
+      "by_type": {
+        "distractor": {
+          "correct": 0,
+          "n": 9
+        },
+        "factual": {
+          "correct": 0,
+          "n": 9
+        },
+        "numerical": {
+          "correct": 1,
+          "n": 9
+        }
+      },
+      "truncated": 3,
+      "mean_score_relative_l2": 0.07737118433371548,
+      "mean_output_relative_l2": 0.2495222624709132,
+      "mean_mean_attention_tv": 0.14552242004546365,
+      "mean_key_relative_l2": 0.1596132751618168
+    },
+    "hadamard_g128": {
+      "n": 27,
+      "correct": 11,
+      "accuracy": 0.4074074074074074,
+      "by_type": {
+        "distractor": {
+          "correct": 2,
+          "n": 9
+        },
+        "factual": {
+          "correct": 5,
+          "n": 9
+        },
+        "numerical": {
+          "correct": 4,
+          "n": 9
+        }
+      },
+      "truncated": 1,
+      "mean_score_relative_l2": 0.048013199023064966,
+      "mean_output_relative_l2": 0.14711403891338334,
+      "mean_mean_attention_tv": 0.08891222263023318,
+      "mean_key_relative_l2": 0.09719609687879595
+    }
+  },
+  "documents": 9,
+  "questions": 27,
+  "predictions": 216,
+  "local_frames": 6804,
+  "cache_layer_checks": 7776,
+  "elapsed_seconds": 93.15976380003849,
+  "test_inference": false,
+  "cpu_threads": 4,
+  "storage": [
+    {
+      "group_size": 32,
+      "payload_bytes_per_key": 64,
+      "metadata_bytes_per_key": 32,
+      "total_bytes_per_key_if_packed": 96,
+      "effective_key_bits_per_element": 6.0,
+      "metadata_over_payload": 0.5,
+      "theoretical_key_compression": 2.6666666666666665,
+      "theoretical_kv_compression_v_bf16": 1.4545454545454546,
+      "actual_implementation": "BF16 reconstructed cache; no packing or measured memory saving"
+    },
+    {
+      "group_size": 64,
+      "payload_bytes_per_key": 64,
+      "metadata_bytes_per_key": 16,
+      "total_bytes_per_key_if_packed": 80,
+      "effective_key_bits_per_element": 5.0,
+      "metadata_over_payload": 0.25,
+      "theoretical_key_compression": 3.2,
+      "theoretical_kv_compression_v_bf16": 1.5238095238095237,
+      "actual_implementation": "BF16 reconstructed cache; no packing or measured memory saving"
+    },
+    {
+      "group_size": 128,
+      "payload_bytes_per_key": 64,
+      "metadata_bytes_per_key": 8,
+      "total_bytes_per_key_if_packed": 72,
+      "effective_key_bits_per_element": 4.5,
+      "metadata_over_payload": 0.125,
+      "theoretical_key_compression": 3.5555555555555554,
+      "theoretical_kv_compression_v_bf16": 1.5609756097560976,
+      "actual_implementation": "BF16 reconstructed cache; no packing or measured memory saving"
+    }
+  ],
+  "selected_group_size": 32,
+  "v1_matching_tokens": false,
+  "v1_token_changes_by_mode": {
+    "bf16": 0,
+    "hadamard_bf16": 0,
+    "identity_g128": 0,
+    "hadamard_g128": 6
+  },
+  "rotation_layout_note": "All new fixed/learned rotations use dense per-head matrices. Historical shared-matrix Hadamard outputs are recorded separately; cross-implementation bitwise equivalence is not assumed."
+}

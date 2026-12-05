@@ -1,0 +1,30 @@
+{
+  "dataset_id": "math559_controlled_retrieval_v1",
+  "release_date": "2026-12-01",
+  "seed": 55920261201,
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "tokenizer_files": {
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  "smoke_dataset_sha256_excluded": "5bcbd5e22972eba28a7bbfa254ff4026f11e978f90222a57b805959cb0440ae5",
+  "files": {
+    "dataset_config.json": "84e8226bcfb3e866473cbcf308728c99061d054a04f98e007bfef68d4814bbe9",
+    "DEVELOPMENT_EXAMPLE.md": "98425545a8f94e08223a68690e7bea61929baa24034761246d6d91c27004e4e1",
+    "development_preflight.json": "9bff61f62d81f42d20536184c97e430c3d1d16166ff9a996813af9a7c666f3f5",
+    "documents/calibration.jsonl": "37e07bef4fcbc193b7fa7a7b2bd9ea93b37628147dfcf251a33f652242b2e6c8",
+    "documents/development.jsonl": "a02edcd53f2f31240869f76c1c8a05434947c3489bc577144f67a214ddc45d3b",
+    "documents/test.jsonl": "0a3e928d8cc2ce0390f7479ffc64d779ad52def80f8438593260d0eaae5275e2",
+    "documents/validation.jsonl": "5da04e71ff3f41afccf0e0d443dbbd4965596f17d120ff7dfcc13f5aa8f0aceb",
+    "folds/holdout_distractor.json": "b8f8c60c98c657a6ed569956f4e95af60a2aef0a1137a8905395d799cd86d0f7",
+    "folds/holdout_factual.json": "5f9449dfb3278bdfb0f352a6aebc0c310794e5175254e73f53ecb096a1d7e76e",
+    "folds/holdout_numerical.json": "a44b343c9ce597b80d985f510523024967ec8b5d5375f6da06eb1f76820f4815",
+    "preflight_config.json": "817def50fabddc51a3493a73b98f1363e12be6bc646dc28d40bae21cd7daa1bb",
+    "sources/audit_dataset.py": "d80f527d17539d5290567681e822e95fde5fef459163a3de1a3d58f206cb54c1",
+    "sources/build_dataset.py": "3f76cf155ff07d4db82e3801655fac45203b52ba360428d43373bf18a409346e",
+    "sources/dataset_protocol.py": "19f29dad1e669680957be13ec9175b963dd8f16f9d800200afc580e5ad912dbe",
+    "statistics.json": "99928d777f7a4152a51e1ca144daec72b28a523c97d5be57e5e497fa591d3c36"
+  }
+}

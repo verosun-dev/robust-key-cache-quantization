@@ -1,0 +1,112 @@
+{
+  "splits": {
+    "development": {
+      "documents": 27,
+      "questions": 162,
+      "questions_by_type": {
+        "factual": 54,
+        "numerical": 54,
+        "distractor": 54
+      },
+      "input_tokens_min": 453,
+      "input_tokens_max": 1638,
+      "context_tokens_by_band": {
+        "short": {
+          "min": 384,
+          "max": 413
+        },
+        "medium": {
+          "min": 897,
+          "max": 916
+        },
+        "long": {
+          "min": 1541,
+          "max": 1562
+        }
+      }
+    },
+    "calibration": {
+      "documents": 108,
+      "questions": 648,
+      "questions_by_type": {
+        "factual": 216,
+        "numerical": 216,
+        "distractor": 216
+      },
+      "input_tokens_min": 453,
+      "input_tokens_max": 1640,
+      "context_tokens_by_band": {
+        "short": {
+          "min": 384,
+          "max": 415
+        },
+        "medium": {
+          "min": 898,
+          "max": 926
+        },
+        "long": {
+          "min": 1536,
+          "max": 1564
+        }
+      }
+    },
+    "validation": {
+      "documents": 54,
+      "questions": 324,
+      "questions_by_type": {
+        "factual": 108,
+        "numerical": 108,
+        "distractor": 108
+      },
+      "input_tokens_min": 453,
+      "input_tokens_max": 1639,
+      "context_tokens_by_band": {
+        "short": {
+          "min": 385,
+          "max": 409
+        },
+        "medium": {
+          "min": 898,
+          "max": 924
+        },
+        "long": {
+          "min": 1536,
+          "max": 1562
+        }
+      }
+    },
+    "test": {
+      "documents": 108,
+      "questions": 648,
+      "questions_by_type": {
+        "factual": 216,
+        "numerical": 216,
+        "distractor": 216
+      },
+      "input_tokens_min": 452,
+      "input_tokens_max": 1641,
+      "context_tokens_by_band": {
+        "short": {
+          "min": 384,
+          "max": 414
+        },
+        "medium": {
+          "min": 896,
+          "max": 925
+        },
+        "long": {
+          "min": 1536,
+          "max": 1566
+        }
+      }
+    }
+  },
+  "question_types": [
+    "factual",
+    "numerical",
+    "distractor"
+  ],
+  "strata": 27,
+  "primary_language": "en",
+  "all_test_inference": "not_run"
+}

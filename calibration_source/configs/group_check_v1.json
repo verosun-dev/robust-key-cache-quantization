@@ -1,0 +1,10 @@
+{
+  "protocol": "development_group_check_v1",
+  "group_sizes": [32, 64, 128],
+  "bits": 4,
+  "rotation": "full_128_normalized_Sylvester_Hadamard_before_contiguous_grouping",
+  "selection_rule": "Highest mean answer accuracy of identity and Hadamard; ties lower mean local attention-output relative L2; ties lower metadata overhead",
+  "data": "frozen 9-document 27-question development_preflight",
+  "metadata": "one FP32 scale and FP32 minimum per group",
+  "test_inference": false
+}

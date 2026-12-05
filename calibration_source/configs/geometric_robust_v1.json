@@ -1,0 +1,49 @@
+{
+  "protocol": "geometric_robust_v1",
+  "bits": 4,
+  "group_size": 32,
+  "selection_source": "results\\step4b_group_check_numerical_20261202_132857",
+  "selection_summary_sha256": "2d9542abe909a3cac442b8b2bf235eef29399177818f4b6be6ec8bb42355cca4",
+  "selection_rule": "Highest mean answer accuracy of identity and Hadamard; ties lower mean local attention-output relative L2; ties lower metadata overhead",
+  "learning_protocol": {
+    "protocol": "rotation_learning_v1",
+    "seed": 55905,
+    "pilot_heldout": "numerical",
+    "pilot_steps": 64,
+    "formal_steps": 128,
+    "batch_documents": 8,
+    "learning_rate": 0.003,
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "adam_epsilon": 1e-08,
+    "gradient_clip_norm": 1.0,
+    "evaluation_interval": 8,
+    "sampled_prefix_keys": 128,
+    "query_rows_per_question": 4,
+    "initialization": "identical fixed 128-dimensional Hadamard for both objectives",
+    "parameterization": "one dense 128x128 orthogonal matrix per layer and physical KV head; shared across documents/types",
+    "optimizer": "Adam step followed by QR retraction with positive-diagonal convention; not claimed to be intrinsic Riemannian Adam",
+    "objective": "per-type mean of per-document/layer/KV-head squared score error divided by reference score energy; equal type mean versus max known type",
+    "quantization_gradient": "straight-through rounding; forward BF16 rotation and grouped 4-bit reconstructed BF16 Keys",
+    "checkpoint_selection": "lowest true full calibration sampled-feature objective including initialization; never validation",
+    "sampling": "uniform prefix positions without answer/evidence labels; uniformly selected question token rows; all associated GQA query heads",
+    "orthogonality_tolerance": 1e-05,
+    "test_inference": false
+  },
+  "test_inference": false,
+  "base_frozen_sha256": "5c1daf0797fe8cf63aa06d47a3db453c08138d9c4ce75680dc364ed40feb89d7",
+  "rho": 0.05,
+  "robust_loss": "mean_types mean_doc_layer_head mean_q_key (abs(z)+rho*norm(q)*norm(e))^2 / max(mean(reference_score^2),1e-12); z=actual BF16-rotated grouped-quantized score minus native score; e=quant(KR.T)R-K; exact supremum of frozen-rounding affine surrogate z+delta_q dot e, not certificate for recomputed BF16 network",
+  "coverage": {
+    "basis": "uncentered second moment of unit native BF16 queries; separate layer and physical KV head; pool only allowed fit types",
+    "energy_fraction": 0.9,
+    "rank": "smallest r reaching 90% eigenvalue energy",
+    "score": "mean over 4 sampled question tokens and all associated heads and 36 layers of squared projection norm / squared query norm",
+    "low_coverage": "below 10th percentile of allowed calibration question scores",
+    "zero_query": "score=0",
+    "usage": "diagnostic only; no tuning or checkpoint selection"
+  },
+  "pilot_gate": "finite nonzero gradients and movement, QR tolerance, true-hard objective verification, fixed-data and budget equality, evaluation controls match; no required accuracy gain or required loss improvement; initial point remains eligible"
+}

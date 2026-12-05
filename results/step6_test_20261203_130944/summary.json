@@ -1,0 +1,1064 @@
+{
+  "factual": {
+    "test_unseen": {
+      "documents": 108,
+      "questions": 216,
+      "modes": {
+        "bf16": {
+          "n": 216,
+          "correct": 212,
+          "accuracy": 0.9814814814814815,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 212
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 212,
+            "quantized_correct": 212,
+            "damaged": 0,
+            "repaired": 0,
+            "conditional_damage_rate": 0.0,
+            "net_accuracy_loss": 0.0,
+            "mean_coverage": 0.9032777387250229
+          }
+        },
+        "identity": {
+          "n": 216,
+          "correct": 147,
+          "accuracy": 0.6805555555555556,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 147
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 212,
+            "quantized_correct": 147,
+            "damaged": 66,
+            "repaired": 1,
+            "conditional_damage_rate": 0.3113207547169811,
+            "net_accuracy_loss": 0.30092592592592593,
+            "mean_coverage": 0.9032777387250229
+          },
+          "mean_score_relative_l2": 0.05009367300113974,
+          "mean_output_relative_l2": 0.15152016898589296,
+          "mean_mean_attention_tv": 0.0934092226263841,
+          "mean_key_relative_l2": 0.09571553267450679
+        },
+        "hadamard": {
+          "n": 216,
+          "correct": 138,
+          "accuracy": 0.6388888888888888,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 138
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 212,
+            "quantized_correct": 138,
+            "damaged": 76,
+            "repaired": 2,
+            "conditional_damage_rate": 0.3584905660377358,
+            "net_accuracy_loss": 0.3425925925925926,
+            "mean_coverage": 0.9032777387250229
+          },
+          "mean_score_relative_l2": 0.03836459235971346,
+          "mean_output_relative_l2": 0.11676063403678077,
+          "mean_mean_attention_tv": 0.07228064779843751,
+          "mean_key_relative_l2": 0.0765460994053143
+        },
+        "average": {
+          "n": 216,
+          "correct": 195,
+          "accuracy": 0.9027777777777778,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 195
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 212,
+            "quantized_correct": 195,
+            "damaged": 19,
+            "repaired": 2,
+            "conditional_damage_rate": 0.08962264150943396,
+            "net_accuracy_loss": 0.0787037037037037,
+            "mean_coverage": 0.9032777387250229
+          },
+          "mean_score_relative_l2": 0.03291402385680474,
+          "mean_output_relative_l2": 0.10427814211260074,
+          "mean_mean_attention_tv": 0.06324475007744912,
+          "mean_key_relative_l2": 0.0697063030881552
+        },
+        "worst": {
+          "n": 216,
+          "correct": 186,
+          "accuracy": 0.8611111111111112,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 186
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 212,
+            "quantized_correct": 186,
+            "damaged": 26,
+            "repaired": 0,
+            "conditional_damage_rate": 0.12264150943396226,
+            "net_accuracy_loss": 0.12037037037037036,
+            "mean_coverage": 0.9032777387250229
+          },
+          "mean_score_relative_l2": 0.03216856420651039,
+          "mean_output_relative_l2": 0.10227030325978478,
+          "mean_mean_attention_tv": 0.062357864063089415,
+          "mean_key_relative_l2": 0.06873352381301756
+        },
+        "geometry": {
+          "n": 216,
+          "correct": 204,
+          "accuracy": 0.9444444444444444,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 204
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 212,
+            "quantized_correct": 204,
+            "damaged": 9,
+            "repaired": 1,
+            "conditional_damage_rate": 0.04245283018867924,
+            "net_accuracy_loss": 0.037037037037037035,
+            "mean_coverage": 0.9032777387250229
+          },
+          "mean_score_relative_l2": 0.0322981900539881,
+          "mean_output_relative_l2": 0.10214467055997618,
+          "mean_mean_attention_tv": 0.06232898030046819,
+          "mean_key_relative_l2": 0.06768736601195824
+        }
+      }
+    },
+    "test_seen": {
+      "documents": 108,
+      "questions": 432,
+      "modes": {
+        "bf16": {
+          "n": 432,
+          "correct": 405,
+          "accuracy": 0.9375,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 190
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 215
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 405,
+            "quantized_correct": 405,
+            "damaged": 0,
+            "repaired": 0,
+            "conditional_damage_rate": 0.0,
+            "net_accuracy_loss": 0.0,
+            "mean_coverage": 0.9007792784161713
+          }
+        },
+        "identity": {
+          "n": 432,
+          "correct": 325,
+          "accuracy": 0.7523148148148148,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 130
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 195
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 405,
+            "quantized_correct": 325,
+            "damaged": 85,
+            "repaired": 5,
+            "conditional_damage_rate": 0.20987654320987653,
+            "net_accuracy_loss": 0.18518518518518517,
+            "mean_coverage": 0.9007792784161713
+          },
+          "mean_score_relative_l2": 0.049895288047268116,
+          "mean_output_relative_l2": 0.15184587745366204,
+          "mean_mean_attention_tv": 0.09257561664723163,
+          "mean_key_relative_l2": 0.09571553267450679
+        },
+        "hadamard": {
+          "n": 432,
+          "correct": 298,
+          "accuracy": 0.6898148148148148,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 120
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 178
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 405,
+            "quantized_correct": 298,
+            "damaged": 117,
+            "repaired": 10,
+            "conditional_damage_rate": 0.28888888888888886,
+            "net_accuracy_loss": 0.24768518518518517,
+            "mean_coverage": 0.9007792784161713
+          },
+          "mean_score_relative_l2": 0.03821251498569767,
+          "mean_output_relative_l2": 0.11744017070601441,
+          "mean_mean_attention_tv": 0.0715949909174441,
+          "mean_key_relative_l2": 0.0765460994053143
+        },
+        "average": {
+          "n": 432,
+          "correct": 371,
+          "accuracy": 0.8587962962962963,
+          "truncated": 1,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 168
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 203
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 405,
+            "quantized_correct": 371,
+            "damaged": 39,
+            "repaired": 5,
+            "conditional_damage_rate": 0.0962962962962963,
+            "net_accuracy_loss": 0.0787037037037037,
+            "mean_coverage": 0.9007792784161713
+          },
+          "mean_score_relative_l2": 0.03279294236000234,
+          "mean_output_relative_l2": 0.10446151340394907,
+          "mean_mean_attention_tv": 0.06273034290667362,
+          "mean_key_relative_l2": 0.0697063030881552
+        },
+        "worst": {
+          "n": 432,
+          "correct": 381,
+          "accuracy": 0.8819444444444444,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 176
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 205
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 405,
+            "quantized_correct": 381,
+            "damaged": 32,
+            "repaired": 8,
+            "conditional_damage_rate": 0.07901234567901234,
+            "net_accuracy_loss": 0.05555555555555555,
+            "mean_coverage": 0.9007792784161713
+          },
+          "mean_score_relative_l2": 0.03206714584082619,
+          "mean_output_relative_l2": 0.10264017260071492,
+          "mean_mean_attention_tv": 0.06178764910475493,
+          "mean_key_relative_l2": 0.06873352381301756
+        },
+        "geometry": {
+          "n": 432,
+          "correct": 381,
+          "accuracy": 0.8819444444444444,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 171
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 210
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 405,
+            "quantized_correct": 381,
+            "damaged": 30,
+            "repaired": 6,
+            "conditional_damage_rate": 0.07407407407407407,
+            "net_accuracy_loss": 0.05555555555555555,
+            "mean_coverage": 0.9007792784161713
+          },
+          "mean_score_relative_l2": 0.03218122215557823,
+          "mean_output_relative_l2": 0.10239668160622711,
+          "mean_mean_attention_tv": 0.06169939471958224,
+          "mean_key_relative_l2": 0.06768736601195824
+        }
+      }
+    }
+  },
+  "numerical": {
+    "test_unseen": {
+      "documents": 108,
+      "questions": 216,
+      "modes": {
+        "bf16": {
+          "n": 216,
+          "correct": 215,
+          "accuracy": 0.9953703703703703,
+          "truncated": 0,
+          "by_type": {
+            "numerical": {
+              "n": 216,
+              "correct": 215
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 215,
+            "quantized_correct": 215,
+            "damaged": 0,
+            "repaired": 0,
+            "conditional_damage_rate": 0.0,
+            "net_accuracy_loss": 0.0,
+            "mean_coverage": 0.8683084434304585
+          }
+        },
+        "identity": {
+          "n": 216,
+          "correct": 195,
+          "accuracy": 0.9027777777777778,
+          "truncated": 0,
+          "by_type": {
+            "numerical": {
+              "n": 216,
+              "correct": 195
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 215,
+            "quantized_correct": 195,
+            "damaged": 20,
+            "repaired": 0,
+            "conditional_damage_rate": 0.09302325581395349,
+            "net_accuracy_loss": 0.09259259259259259,
+            "mean_coverage": 0.8683084434304585
+          },
+          "mean_score_relative_l2": 0.0496027053651569,
+          "mean_output_relative_l2": 0.15183604115525673,
+          "mean_mean_attention_tv": 0.09135551791812518,
+          "mean_key_relative_l2": 0.09571553267450679
+        },
+        "hadamard": {
+          "n": 216,
+          "correct": 178,
+          "accuracy": 0.8240740740740741,
+          "truncated": 0,
+          "by_type": {
+            "numerical": {
+              "n": 216,
+              "correct": 178
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 215,
+            "quantized_correct": 178,
+            "damaged": 37,
+            "repaired": 0,
+            "conditional_damage_rate": 0.17209302325581396,
+            "net_accuracy_loss": 0.1712962962962963,
+            "mean_coverage": 0.8683084434304585
+          },
+          "mean_score_relative_l2": 0.03799182809507217,
+          "mean_output_relative_l2": 0.11807705484324019,
+          "mean_mean_attention_tv": 0.07079303739046286,
+          "mean_key_relative_l2": 0.0765460994053143
+        },
+        "average": {
+          "n": 216,
+          "correct": 209,
+          "accuracy": 0.9675925925925926,
+          "truncated": 0,
+          "by_type": {
+            "numerical": {
+              "n": 216,
+              "correct": 209
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 215,
+            "quantized_correct": 209,
+            "damaged": 6,
+            "repaired": 0,
+            "conditional_damage_rate": 0.027906976744186046,
+            "net_accuracy_loss": 0.027777777777777776,
+            "mean_coverage": 0.8683084434304585
+          },
+          "mean_score_relative_l2": 0.031965794690373577,
+          "mean_output_relative_l2": 0.10179120516168953,
+          "mean_mean_attention_tv": 0.06031971106783836,
+          "mean_key_relative_l2": 0.06871665977010599
+        },
+        "worst": {
+          "n": 216,
+          "correct": 205,
+          "accuracy": 0.9490740740740741,
+          "truncated": 0,
+          "by_type": {
+            "numerical": {
+              "n": 216,
+              "correct": 205
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 215,
+            "quantized_correct": 205,
+            "damaged": 10,
+            "repaired": 0,
+            "conditional_damage_rate": 0.046511627906976744,
+            "net_accuracy_loss": 0.046296296296296294,
+            "mean_coverage": 0.8683084434304585
+          },
+          "mean_score_relative_l2": 0.03191346408503958,
+          "mean_output_relative_l2": 0.10336365479903874,
+          "mean_mean_attention_tv": 0.06110498943574988,
+          "mean_key_relative_l2": 0.06873352381301756
+        },
+        "geometry": {
+          "n": 216,
+          "correct": 210,
+          "accuracy": 0.9722222222222222,
+          "truncated": 0,
+          "by_type": {
+            "numerical": {
+              "n": 216,
+              "correct": 210
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 215,
+            "quantized_correct": 210,
+            "damaged": 5,
+            "repaired": 0,
+            "conditional_damage_rate": 0.023255813953488372,
+            "net_accuracy_loss": 0.023148148148148147,
+            "mean_coverage": 0.8683084434304585
+          },
+          "mean_score_relative_l2": 0.032035253364969284,
+          "mean_output_relative_l2": 0.10329397041131015,
+          "mean_mean_attention_tv": 0.061140234047477995,
+          "mean_key_relative_l2": 0.06791961860712865
+        }
+      }
+    },
+    "test_seen": {
+      "documents": 108,
+      "questions": 432,
+      "modes": {
+        "bf16": {
+          "n": 432,
+          "correct": 402,
+          "accuracy": 0.9305555555555556,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 190
+            },
+            "factual": {
+              "n": 216,
+              "correct": 212
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 402,
+            "quantized_correct": 402,
+            "damaged": 0,
+            "repaired": 0,
+            "conditional_damage_rate": 0.0,
+            "net_accuracy_loss": 0.0,
+            "mean_coverage": 0.9006395355832798
+          }
+        },
+        "identity": {
+          "n": 432,
+          "correct": 277,
+          "accuracy": 0.6412037037037037,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 130
+            },
+            "factual": {
+              "n": 216,
+              "correct": 147
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 402,
+            "quantized_correct": 277,
+            "damaged": 131,
+            "repaired": 6,
+            "conditional_damage_rate": 0.32587064676616917,
+            "net_accuracy_loss": 0.28935185185185186,
+            "mean_coverage": 0.9006395355832798
+          },
+          "mean_score_relative_l2": 0.050140771865259545,
+          "mean_output_relative_l2": 0.1516879413689802,
+          "mean_mean_attention_tv": 0.09360246900136107,
+          "mean_key_relative_l2": 0.09571553267450679
+        },
+        "hadamard": {
+          "n": 432,
+          "correct": 258,
+          "accuracy": 0.5972222222222222,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 120
+            },
+            "factual": {
+              "n": 216,
+              "correct": 138
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 402,
+            "quantized_correct": 258,
+            "damaged": 156,
+            "repaired": 12,
+            "conditional_damage_rate": 0.3880597014925373,
+            "net_accuracy_loss": 0.3333333333333333,
+            "mean_coverage": 0.9006395355832798
+          },
+          "mean_score_relative_l2": 0.03839889711801831,
+          "mean_output_relative_l2": 0.1167819603027847,
+          "mean_mean_attention_tv": 0.07233879612143143,
+          "mean_key_relative_l2": 0.0765460994053143
+        },
+        "average": {
+          "n": 432,
+          "correct": 363,
+          "accuracy": 0.8402777777777778,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 173
+            },
+            "factual": {
+              "n": 216,
+              "correct": 190
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 402,
+            "quantized_correct": 363,
+            "damaged": 47,
+            "repaired": 8,
+            "conditional_damage_rate": 0.11691542288557213,
+            "net_accuracy_loss": 0.09027777777777778,
+            "mean_coverage": 0.9006395355832798
+          },
+          "mean_score_relative_l2": 0.032242422248750714,
+          "mean_output_relative_l2": 0.10097537274230432,
+          "mean_mean_attention_tv": 0.06180900370056833,
+          "mean_key_relative_l2": 0.06871665977010599
+        },
+        "worst": {
+          "n": 432,
+          "correct": 362,
+          "accuracy": 0.8379629629629629,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 176
+            },
+            "factual": {
+              "n": 216,
+              "correct": 186
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 402,
+            "quantized_correct": 362,
+            "damaged": 48,
+            "repaired": 8,
+            "conditional_damage_rate": 0.11940298507462686,
+            "net_accuracy_loss": 0.09259259259259259,
+            "mean_coverage": 0.9006395355832798
+          },
+          "mean_score_relative_l2": 0.03219469590156159,
+          "mean_output_relative_l2": 0.10209349683108797,
+          "mean_mean_attention_tv": 0.0624140864184247,
+          "mean_key_relative_l2": 0.06873352381301756
+        },
+        "geometry": {
+          "n": 432,
+          "correct": 366,
+          "accuracy": 0.8472222222222222,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 167
+            },
+            "factual": {
+              "n": 216,
+              "correct": 199
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 402,
+            "quantized_correct": 366,
+            "damaged": 45,
+            "repaired": 9,
+            "conditional_damage_rate": 0.11194029850746269,
+            "net_accuracy_loss": 0.08333333333333333,
+            "mean_coverage": 0.9006395355832798
+          },
+          "mean_score_relative_l2": 0.03233504085322662,
+          "mean_output_relative_l2": 0.10274326446700272,
+          "mean_mean_attention_tv": 0.06249267246225396,
+          "mean_key_relative_l2": 0.06791961860712865
+        }
+      }
+    }
+  },
+  "distractor": {
+    "test_unseen": {
+      "documents": 108,
+      "questions": 216,
+      "modes": {
+        "bf16": {
+          "n": 216,
+          "correct": 190,
+          "accuracy": 0.8796296296296297,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 190
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 190,
+            "quantized_correct": 190,
+            "damaged": 0,
+            "repaired": 0,
+            "conditional_damage_rate": 0.0,
+            "net_accuracy_loss": 0.0,
+            "mean_coverage": 0.9033716344830308
+          }
+        },
+        "identity": {
+          "n": 216,
+          "correct": 130,
+          "accuracy": 0.6018518518518519,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 130
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 190,
+            "quantized_correct": 130,
+            "damaged": 65,
+            "repaired": 5,
+            "conditional_damage_rate": 0.34210526315789475,
+            "net_accuracy_loss": 0.2777777777777778,
+            "mean_coverage": 0.9033716344830308
+          },
+          "mean_score_relative_l2": 0.05018787072937934,
+          "mean_output_relative_l2": 0.1518557137520674,
+          "mean_mean_attention_tv": 0.09379571537633806,
+          "mean_key_relative_l2": 0.09571553267450679
+        },
+        "hadamard": {
+          "n": 216,
+          "correct": 120,
+          "accuracy": 0.5555555555555556,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 120
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 190,
+            "quantized_correct": 120,
+            "damaged": 80,
+            "repaired": 10,
+            "conditional_damage_rate": 0.42105263157894735,
+            "net_accuracy_loss": 0.32407407407407407,
+            "mean_coverage": 0.9033716344830308
+          },
+          "mean_score_relative_l2": 0.03843320187632317,
+          "mean_output_relative_l2": 0.11680328656878863,
+          "mean_mean_attention_tv": 0.07239694444442535,
+          "mean_key_relative_l2": 0.0765460994053143
+        },
+        "average": {
+          "n": 216,
+          "correct": 168,
+          "accuracy": 0.7777777777777778,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 168
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 190,
+            "quantized_correct": 168,
+            "damaged": 26,
+            "repaired": 4,
+            "conditional_damage_rate": 0.1368421052631579,
+            "net_accuracy_loss": 0.10185185185185185,
+            "mean_coverage": 0.9033716344830308
+          },
+          "mean_score_relative_l2": 0.03278114118535185,
+          "mean_output_relative_l2": 0.10277373960115392,
+          "mean_mean_attention_tv": 0.0630627895826129,
+          "mean_key_relative_l2": 0.06946768174609434
+        },
+        "worst": {
+          "n": 216,
+          "correct": 173,
+          "accuracy": 0.8009259259259259,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 173
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 190,
+            "quantized_correct": 173,
+            "damaged": 26,
+            "repaired": 9,
+            "conditional_damage_rate": 0.1368421052631579,
+            "net_accuracy_loss": 0.0787037037037037,
+            "mean_coverage": 0.9033716344830308
+          },
+          "mean_score_relative_l2": 0.03210726645945825,
+          "mean_output_relative_l2": 0.10166074271479356,
+          "mean_mean_attention_tv": 0.06194586754170986,
+          "mean_key_relative_l2": 0.06851529234899344
+        },
+        "geometry": {
+          "n": 216,
+          "correct": 168,
+          "accuracy": 0.7777777777777778,
+          "truncated": 0,
+          "by_type": {
+            "distractor": {
+              "n": 216,
+              "correct": 168
+            }
+          },
+          "damage": {
+            "n": 216,
+            "documents": 108,
+            "bf16_correct": 190,
+            "quantized_correct": 168,
+            "damaged": 28,
+            "repaired": 6,
+            "conditional_damage_rate": 0.14736842105263157,
+            "net_accuracy_loss": 0.10185185185185185,
+            "mean_coverage": 0.9033716344830308
+          },
+          "mean_score_relative_l2": 0.03167744370535977,
+          "mean_output_relative_l2": 0.10052798410586099,
+          "mean_mean_attention_tv": 0.06120266847685171,
+          "mean_key_relative_l2": 0.06663060582115411
+        }
+      }
+    },
+    "test_seen": {
+      "documents": 108,
+      "questions": 432,
+      "modes": {
+        "bf16": {
+          "n": 432,
+          "correct": 427,
+          "accuracy": 0.9884259259259259,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 212
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 215
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 427,
+            "quantized_correct": 427,
+            "damaged": 0,
+            "repaired": 0,
+            "conditional_damage_rate": 0.0,
+            "net_accuracy_loss": 0.0,
+            "mean_coverage": 0.900724690008924
+          }
+        },
+        "identity": {
+          "n": 432,
+          "correct": 342,
+          "accuracy": 0.7916666666666666,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 147
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 195
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 427,
+            "quantized_correct": 342,
+            "damaged": 86,
+            "repaired": 1,
+            "conditional_damage_rate": 0.20140515222482436,
+            "net_accuracy_loss": 0.19675925925925927,
+            "mean_coverage": 0.900724690008924
+          },
+          "mean_score_relative_l2": 0.04984818918314832,
+          "mean_output_relative_l2": 0.15167810507057483,
+          "mean_mean_attention_tv": 0.09238237027225464,
+          "mean_key_relative_l2": 0.09571553267450679
+        },
+        "hadamard": {
+          "n": 432,
+          "correct": 316,
+          "accuracy": 0.7314814814814815,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 138
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 178
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 427,
+            "quantized_correct": 316,
+            "damaged": 113,
+            "repaired": 2,
+            "conditional_damage_rate": 0.2646370023419204,
+            "net_accuracy_loss": 0.2569444444444444,
+            "mean_coverage": 0.900724690008924
+          },
+          "mean_score_relative_l2": 0.03817821022739282,
+          "mean_output_relative_l2": 0.1174188444400105,
+          "mean_mean_attention_tv": 0.07153684259445019,
+          "mean_key_relative_l2": 0.0765460994053143
+        },
+        "average": {
+          "n": 432,
+          "correct": 393,
+          "accuracy": 0.9097222222222222,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 182
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 211
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 427,
+            "quantized_correct": 393,
+            "damaged": 35,
+            "repaired": 1,
+            "conditional_damage_rate": 0.08196721311475409,
+            "net_accuracy_loss": 0.0787037037037037,
+            "mean_coverage": 0.900724690008924
+          },
+          "mean_score_relative_l2": 0.03257890879187634,
+          "mean_output_relative_l2": 0.10332591179189662,
+          "mean_mean_attention_tv": 0.062186826283850895,
+          "mean_key_relative_l2": 0.06946768174609434
+        },
+        "worst": {
+          "n": 432,
+          "correct": 401,
+          "accuracy": 0.9282407407407407,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 194
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 207
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 427,
+            "quantized_correct": 401,
+            "damaged": 28,
+            "repaired": 2,
+            "conditional_damage_rate": 0.06557377049180328,
+            "net_accuracy_loss": 0.06018518518518518,
+            "mean_coverage": 0.900724690008924
+          },
+          "mean_score_relative_l2": 0.031929912947339704,
+          "mean_output_relative_l2": 0.10166893384737502,
+          "mean_mean_attention_tv": 0.06099069623600926,
+          "mean_key_relative_l2": 0.06851529234899344
+        },
+        "geometry": {
+          "n": 432,
+          "correct": 409,
+          "accuracy": 0.9467592592592593,
+          "truncated": 0,
+          "by_type": {
+            "factual": {
+              "n": 216,
+              "correct": 196
+            },
+            "numerical": {
+              "n": 216,
+              "correct": 213
+            }
+          },
+          "damage": {
+            "n": 432,
+            "documents": 108,
+            "bf16_correct": 427,
+            "quantized_correct": 409,
+            "damaged": 20,
+            "repaired": 2,
+            "conditional_damage_rate": 0.0468384074941452,
+            "net_accuracy_loss": 0.041666666666666664,
+            "mean_coverage": 0.900724690008924
+          },
+          "mean_score_relative_l2": 0.03148255516568031,
+          "mean_output_relative_l2": 0.10117256243857854,
+          "mean_mean_attention_tv": 0.06031926830875047,
+          "mean_key_relative_l2": 0.06663060582115411
+        }
+      }
+    }
+  }
+}

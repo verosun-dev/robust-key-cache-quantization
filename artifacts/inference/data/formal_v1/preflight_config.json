@@ -1,0 +1,19 @@
+{
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "local_model_dir": "models/Qwen2.5-3B-Instruct",
+  "dtype": "bfloat16",
+  "device": "cuda:0",
+  "attention_implementation": "eager",
+  "seed": 559,
+  "max_input_tokens": 2048,
+  "max_new_tokens": 32,
+  "repeats": 2,
+  "system_prompt": "Answer the question using only the supplied register. Return only the requested value, without explanation. If the value is absent, return UNKNOWN.",
+  "dataset": "data/formal_v1/development_preflight.json",
+  "dataset_role": "development_preflight_only",
+  "scope_note": "Development-only preflight for the frozen synthetic dataset. No calibration, validation or test inference.",
+  "run_prefix": "step2_dev_preflight",
+  "report_title": "Step 2: independent development preflight",
+  "next_step_note": "The dataset and three holdout folds are frozen. This check uses development data only."
+}
